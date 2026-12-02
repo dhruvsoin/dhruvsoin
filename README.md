@@ -1,4 +1,4 @@
-<img src="./assets/header.svg" width="100%" alt="Dhruv Soin — Data & AI Builder, Bengaluru"/>
+<img src="./assets/banner.svg" width="100%" alt="Dhruv Soin — Data & AI Builder, Bengaluru"/>
 
 <div align="center">
 

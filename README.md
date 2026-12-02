@@ -83,15 +83,20 @@ Fully local RAG over your PDFs — no API keys, no cloud, nothing leaves the mac
 
 ### 🏆 Hackathons
 
-| | Event | Result |
-|:--:|:--|:--|
-| 🥇 | **Sudo//Build International Hackathon** — CHRIST University | **1st** · 200+ teams, 6 countries |
-| 🥇 | **UiPath Agentic AI Hackathon** | **1st** |
-| 🥇 | **TechBiz** — Presidency University | **1st** |
-| 🥇 | **Qlik Datathon** | **1st** |
-| 🥈 | **St. Francis De Sales Degree College** — Healthcare ERP | **2nd** |
-| 🏅 | **KCE Coimbatore** | Top 5 |
-| 🏅 | **Aarohan, IIT Bombay** — Viksit Bharat Challenge | Top 12 |
+<sub>**5 hackathon wins** (3× 1st, 2× 2nd) · **1 datathon win** · 10 podium / finalist finishes</sub>
+
+| | Event | Result | When |
+|:--:|:--|:--|:--|
+| 🥇 | **Qlik Datathon 2026** | **1st** | Aug 2026 |
+| 🥇 | **TechBiz** — Presidency University · national, 24h | **1st** | Feb 2026 |
+| 🥈 | **Techkriti'26** — St. Francis De Sales College · national | **2nd** | Jan 2026 |
+| 🏅 | **Aarohan Viksit Bharat Hackathon** — IIT Bombay · national | Top 12 | Dec 2025 |
+| 🥇 | **UiPath Agentic AI Hackathon** — national | **1st** | Oct 2025 |
+| 🥇 | **SUDO//BUILD** — CHRIST University · international, 24h | **1st** · 200 teams, 6 countries | Sep 2025 |
+| 🥈 | **Hackverse 2.0** — Kristu Jayanti University · national, 24h | **2nd** | Sep 2025 |
+| 🏅 | **HackSpora'25** — Karpagam Academy · national, 24h | Top 4 · 143 teams | Sep 2025 |
+| 🥈 | **Ideathon'25 (SIH)** | **2nd** | Sep 2025 |
+| 🥈 | **Skill-A-Thon** | **Runner-up** | Jan 2025 |
 
 ---
 

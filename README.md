@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:0a2e1a,50:064e3b,100:10b981&height=200&section=header&text=Dhruv%20Soin&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20%26%20AI%20Builder%20%E2%80%A2%20Bengaluru&descAlignY=58&descSize=18&descColor=a7f3d0)
+<img src="./assets/header.svg" width="100%" alt="Dhruv Soin — Data & AI Builder, Bengaluru"/>
 
 <div align="center">
 
@@ -133,8 +133,8 @@ Fully local RAG over your PDFs — no API keys, no cloud, nothing leaves the mac
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dhruvsoin/dhruvsoin/output/github-snake-dark.svg">
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/dhruvsoin/dhruvsoin/output/github-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dhruvsoin/dhruvsoin/output/github-contribution-grid-snake-dark.svg">
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/dhruvsoin/dhruvsoin/output/github-contribution-grid-snake.svg">
 </picture>
 
 </div>
@@ -148,4 +148,4 @@ Best way to reach me → **info.dhruvsoin@gmail.com**
 
 </div>
 
-![footer](https://capsule-render.vercel.app/api?type=shark&color=0:10b981,50:065f46,100:0a2e1a&height=90&section=footer)
+<img src="./assets/footer.svg" width="100%" alt=""/>

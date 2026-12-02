@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=20&duration=2800&pause=1200&color=10B981&center=true&vCenter=true&width=640&lines=I+build+RAG+apps+and+multi-agent+systems;Then+I+break+them+and+learn+why;4%C3%97+Hackathon+Champion+%F0%9F%8F%86)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=20&duration=2800&pause=1200&color=10B981&center=true&vCenter=true&width=640&lines=I+build+RAG+apps+and+multi-agent+systems;Then+I+break+them+and+learn+why;5%C3%97+Hackathon+%2B+1%C3%97+Datathon+Champion+%F0%9F%8F%86)](https://git.io/typing-svg)
 
 <a href="https://dhruvsoin.vercel.app"><img src="https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/dhruv-soin"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
@@ -17,7 +17,7 @@
 
 CS / Data Science student at **Kristu Jayanti University**, Bengaluru. I learn by shipping — multi-agent systems, RAG chatbots, LLM tools, dashboards, whatever solves an actual problem.
 
-- 🏆 **4× hackathon champion** as team lead (national + international)
+- 🏆 **5× hackathon champion + 1× datathon champion** as team lead (national + international)
 - 🧠 Currently deep into **agentic AI** — orchestration, tool use, human-in-the-loop
 - 🎤 Student secretary — I help run the tech events and hackathons on campus
 - 🎥 I also make short-form videos about tech and building stuff

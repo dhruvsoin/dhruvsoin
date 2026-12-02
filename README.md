@@ -2,8 +2,9 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=20&duration=2800&pause=1200&color=10B981&center=true&vCenter=true&width=640&lines=I+build+RAG+apps+and+AI+tools;Then+I+break+them+and+learn+why;4%C3%97+Hackathon+Champion+%F0%9F%8F%86)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=20&duration=2800&pause=1200&color=10B981&center=true&vCenter=true&width=640&lines=I+build+RAG+apps+and+multi-agent+systems;Then+I+break+them+and+learn+why;4%C3%97+Hackathon+Champion+%F0%9F%8F%86)](https://git.io/typing-svg)
 
+<a href="https://dhruvsoin.vercel.app"><img src="https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/dhruv-soin"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:info.dhruvsoin@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://www.instagram.com/dhruvsoin"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
@@ -14,10 +15,10 @@
 
 ### 👋 Hey, I'm Dhruv
 
-CS / Data Science student at **Kristu Jayanti University**, Bengaluru. I learn by shipping — RAG chatbots, LLM tools, dashboards, whatever solves an actual problem.
+CS / Data Science student at **Kristu Jayanti University**, Bengaluru. I learn by shipping — multi-agent systems, RAG chatbots, LLM tools, dashboards, whatever solves an actual problem.
 
 - 🏆 **4× hackathon champion** as team lead (national + international)
-- 🌐 **Google Gemini Student Ambassador**
+- 🧠 Currently deep into **agentic AI** — orchestration, tool use, human-in-the-loop
 - 🎤 Student secretary — I help run the tech events and hackathons on campus
 - 🎥 I also make short-form videos about tech and building stuff
 
@@ -29,11 +30,20 @@ CS / Data Science student at **Kristu Jayanti University**, Bengaluru. I learn b
 <tr>
 <td width="50%" valign="top">
 
-**[🎬 CreatorOS](#)**<br>
-AI copilot for content creators — script writing, ideas, planning, in one place.<br>
+**[🌊 Samanvaya](https://github.com/dhruvsoin/Samanvaya_24-Shift)**<br>
+Multi-agent command system for urban flood emergencies — agents for intake, severity scoring, resource allocation and live rerouting, with human-in-the-loop approvals and SMS fallback. Multilingual (EN · ಕನ್ನಡ · हिन्दी). 269 tests.<br>
+<sub>Python · Multi-agent · Event bus · Optimization</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**[🎬 CreatorOS](https://github.com/dhruvsoin/Script_Studio)**<br>
+AI copilot for short-form creators — turns a rough idea into hook, script, shot list, captions and hashtags, streamed token-by-token.<br>
 <sub>Flask · Groq (Llama 3.3 70B) · Clerk auth · Postgres · Render</sub>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **[🎓 EduHats](https://github.com/dhruvsoin/EduHats-Streamlit)**<br>
@@ -41,8 +51,6 @@ Scrapes live job posts, extracts in-demand skills with an LLM, and shows what a 
 <sub>Streamlit · Groq · JobSpy · ReportLab</sub>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **[🤖 KJU-Bot](https://github.com/dhruvsoin/KJU-Bot)**<br>
@@ -50,6 +58,8 @@ RAG chatbot for my university — scraped the official site, embedded it into FA
 <sub>FAISS · Sentence Transformers · Groq · Streamlit</sub>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **[📊 Sales Performance Dashboard](https://github.com/dhruvsoin/sales_perfomance_dashboard)**<br>
@@ -57,8 +67,17 @@ End-to-end analytics on 10K retail orders: Python cleaning → SQL window-functi
 <sub>Pandas · SQL · Power BI</sub>
 
 </td>
+<td width="50%" valign="top">
+
+**[🔒 Offline RAG Bot](https://github.com/dhruvsoin/Offline_Bot)**<br>
+Fully local RAG over your PDFs — no API keys, no cloud, nothing leaves the machine.<br>
+<sub>FAISS · MiniLM embeddings · Mistral-7B (GPT4All)</sub>
+
+</td>
 </tr>
 </table>
+
+<sub>More on my <a href="https://github.com/dhruvsoin?tab=repositories">repositories tab</a>.</sub>
 
 ---
 
@@ -104,6 +123,17 @@ End-to-end analytics on 10K retail orders: Python cleaning → SQL window-functi
 </div>
 
 **Currently learning →** LangGraph agents · LangSmith evals · MLflow · Qdrant / Pinecone · Kafka
+
+---
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dhruvsoin/dhruvsoin/output/github-snake-dark.svg">
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/dhruvsoin/dhruvsoin/output/github-snake.svg">
+</picture>
+
+</div>
 
 ---
 

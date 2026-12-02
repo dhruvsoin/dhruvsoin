@@ -83,7 +83,7 @@ Fully local RAG over your PDFs — no API keys, no cloud, nothing leaves the mac
 
 ### 🏆 Hackathons
 
-<sub>**5 hackathon wins** (3× 1st, 2× 2nd) · **1 datathon win** · 10 podium / finalist finishes</sub>
+<sub>**5 hackathon wins** (3× 1st, 2× 2nd) · **1 datathon win** · 9 podium / finalist finishes</sub>
 
 | | Event | Result | When |
 |:--:|:--|:--|:--|
@@ -96,7 +96,6 @@ Fully local RAG over your PDFs — no API keys, no cloud, nothing leaves the mac
 | 🥈 | **Hackverse 2.0** — Kristu Jayanti University · national, 24h | **2nd** | Sep 2025 |
 | 🏅 | **HackSpora'25** — Karpagam Academy · national, 24h | Top 4 · 143 teams | Sep 2025 |
 | 🥈 | **Ideathon'25 (SIH)** | **2nd** | Sep 2025 |
-| 🥈 | **Skill-A-Thon** | **Runner-up** | Jan 2025 |
 
 ---
 

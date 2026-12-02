@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=venom&color=0:0a2e1a,50:064e3b,100:10b981&height=200&section=header&text=Dhruv%20Soin&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=52&desc=Data%20%26%20AI%20Builder%20%E2%80%A2%20Bengaluru&descAlignY=74&descSize=17&descColor=a7f3d0)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:0a2e1a,50:064e3b,100:10b981&height=200&section=header&text=Dhruv%20Soin&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20%26%20AI%20Builder%20%E2%80%A2%20Bengaluru&descAlignY=58&descSize=18&descColor=a7f3d0)
 
 <div align="center">
 
